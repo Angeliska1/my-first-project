@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Country Explorer</h1>
+    <p class="subtitle">Search any country and get live data</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Type a country e.g Nigeria" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="errorMsg" class="error hidden"></div>
+    <div id="loading" class="loading hidden">Fetching data...</div>
+
+    <div id="result" class="result hidden">
+      <h2 id="countryName"></h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="info-label">Capital</span>
+          <span class="info-value" id="capital"></span>
+        </div>
+        <div class="info-card">
+          <span class="info-label">Population</span>
+          <span class="info-value" id="population"></span>
+        </div>
+        <div class="info-card">
+          <span class="info-label">Region</span>
+          <span class="info-value" id="region"></span>
+        </div>
+        <div class="info-card">
+          <span class="info-label">Currency</span>
+          <span class="info-value" id="currency"></span>
+        </div>
+      </div>
+      <img id="flag" src="" alt="Country flag" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
